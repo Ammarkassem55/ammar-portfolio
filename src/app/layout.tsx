@@ -10,6 +10,8 @@ const ibmPlexSans = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ammar-portfolio-omega-liart.vercel.app"),
+
   title: {
     default: "Ammar Qassem | Frontend Developer",
     template: "%s | Ammar Qassem",
